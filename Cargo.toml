@@ -8,5 +8,5 @@ base64 = "0.22.1"
 clap = { version = "4.5.58", features = ["derive"] }
 rand = "0.10.0"
 rcgen = "0.14.7"
-rocket = { version = "0.5.1", features = ["tls"] }
+rocket = { version = "0.5.2", features = ["tls"] }
 time = "0.3.47"
